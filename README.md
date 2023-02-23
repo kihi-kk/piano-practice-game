@@ -19,6 +19,7 @@
 .
 ├── assets
 │    ├──notes
+│        ├──notes
 ├── fpro_game.py
 └── README.md
 </pre>
