@@ -1,7 +1,5 @@
 #kawashima 2023/2/22
 #ピアノの練習プログラム
-#参考にした動画：https://www.youtube.com/watch?v=47c_1wOa2so
-#あとはコマンドラインで曲選択とボタン配置の調整
 
 import pygame
 import piano_lists as pl
