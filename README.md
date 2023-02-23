@@ -14,14 +14,30 @@
 ## 仕様
 パソコンだけでピアノを演奏できるデモである。
 また、曲のデータを格納したcsvファイルをコマンドラインから指定することで好きな曲を練習することができる．
+### プレイ
+ゲームをプレイするためには，コマンドプロンプトで以下を入力する．csvファイルは曲に合わせて選択できるようにしたが，今選択できる曲はsamp.csvのみである．
+<pre>python3 fpro.py samp.csv</pre>
+
 ### ディレクトリ構成
+notesファイルの中にピアノの音源が入っている．pictファイルの中にゲームで表示する画像が入っている．songファイルの中に曲のデータが格納されたcsvファイルが入っている．
 <pre>
 .
-├── assets
-│    ├──notes
-│        ├──notes
-├── fpro_game.py
-└── README.md
+├ assets
+│ ├ notes
+│   ├ A0.wav
+│   ├ A1.wav
+│   ├   .
+│   ├   .
+│   ├   .
+│ ├ pict
+│   ├ notes.png
+│   ├ uchuu.jpeg
+│ ├ song
+│   ├ samp.csv
+├ fpro_game.py
+├ fpro_set.py
+├ fpro.py
+└ README.md
 </pre>
 
 ## 今後の展望
