@@ -41,7 +41,7 @@ for i in range(len(white_notes)):
 
 for i in range(len(black_notes)):
     black_sounds.append(mixer.Sound(f'assets/notes/{black_notes[i]}.wav'))
-    
+
 img_notes=pygame.image.load('assets/pict/notes.png')
 
 #colorkey=img_notes.get_at((0,0))
@@ -219,15 +219,15 @@ while run:
                   'P': f'B{right_oct}'}
     timer.tick(fps)
     #screen.fill('gray')
-    
+
     #ゲームクラスの実行
     game.run()
-    
+
     white_keys, black_keys = draw_piano(active_whites, active_blacks)
     draw_hands(right_oct, left_oct, right_hand, left_hand)
     draw_hand_space(right_oct, left_oct)
     active_whites = draw_active(active_whites)
-    
+
     end=time.time() - start
     #print(song[note]['time'])
     if note < song_len:
@@ -283,11 +283,11 @@ while run:
             #print(note)
             #print(end)
             note+=1
-            
+
         #left_oct = int(song[note]['key'][1])
         #print(left_oct)
-    
-    
+
+
     if len(notes_x) != 0:
         draw_notes(notes_x,notes_y)
         for i in range(len(notes_y)):
@@ -298,8 +298,8 @@ while run:
             notes_x.pop(remove_id)
             notes_y.pop(remove_id)
         remove_id=-1
-        
-    
+
+
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             run = False
